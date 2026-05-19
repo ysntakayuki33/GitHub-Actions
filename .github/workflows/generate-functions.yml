@@ -1,5 +1,7 @@
 name: Generate functions
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   generate:
     runs-on: ubuntu-latest
