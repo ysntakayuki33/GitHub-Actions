@@ -1,5 +1,7 @@
 name: Compare functions
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   compare:
     runs-on: ubuntu-latest

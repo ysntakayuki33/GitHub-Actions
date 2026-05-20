@@ -1,5 +1,7 @@
 name: Share job data
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   before:
     runs-on: ubuntu-latest

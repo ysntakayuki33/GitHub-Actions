@@ -1,2 +1,4 @@
 name: Invalid
-on: push
+on:
+  push:
+  workflow_dispatch:

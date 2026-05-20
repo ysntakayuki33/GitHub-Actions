@@ -1,5 +1,7 @@
 name: Cache
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   cache:
     runs-on: ubuntu-latest
