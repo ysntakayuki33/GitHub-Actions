@@ -1,5 +1,7 @@
 name: Sequential jobs
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   first:                   # 依存ジョブがないので最初に実行される
     runs-on: ubuntu-latest

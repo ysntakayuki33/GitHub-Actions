@@ -1,5 +1,7 @@
 name: Add mask
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   log:
     runs-on: ubuntu-latest

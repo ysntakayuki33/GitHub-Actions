@@ -1,5 +1,7 @@
 name: Concurrency
-on: push
+on:
+  push:
+  workflow_dispatch:
 concurrency: ${{ github.workflow }} # Concurrencyグループへワークフロー名を指定
 jobs:
   sleep:
