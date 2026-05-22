@@ -1,7 +1,7 @@
 name: github-output
 on: 
   push:
-  workflow_dispatch
+  workflow_dispatch:
 job:
   share:
     runs-on:ubuntu-latest
