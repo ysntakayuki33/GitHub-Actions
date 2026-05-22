@@ -2,9 +2,9 @@ name: github-output
 on: 
   push:
   workflow_dispatch:
-job:
+jobs:
   share:
-    runs-on:ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - id: 1234
         run: echo "good=bye" >> "${GITHUB_OUTPUT}"
