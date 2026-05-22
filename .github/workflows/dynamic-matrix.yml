@@ -1,5 +1,7 @@
 name: Dynamic matrix
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   prepare:
     runs-on: ubuntu-latest

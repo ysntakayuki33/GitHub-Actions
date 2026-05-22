@@ -1,5 +1,7 @@
 name: Dump
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   debug:
     runs-on: ubuntu-latest

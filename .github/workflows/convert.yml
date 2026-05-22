@@ -1,5 +1,7 @@
 name: Convert
-on: push
+on:
+  push:
+  workflow_dispatch:
 env:
   TIMEOUT: 1
 jobs:

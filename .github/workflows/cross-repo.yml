@@ -1,5 +1,7 @@
 name: Cross repo
-on: push
+on:
+  push:
+  workflow_dispatch:
 env:
   TARGET_REPO: another-repo # GitHub Appsのインストール時に設定したリポジトリ
 jobs:
