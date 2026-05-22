@@ -1,0 +1,13 @@
+name: github-output
+on: 
+  push:
+  workflow_dispatch
+job:
+  share:
+    runs-on:ubuntu-latest
+    steps:
+      - id: 1234
+        run: echo "good=bye" >> "${GITHUB_OUTPUT}"
+      - env:
+          OUT: ${{steps.1234.output.good}}
+        run: echo "${OUT}"
